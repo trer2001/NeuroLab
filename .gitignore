@@ -1,0 +1,4 @@
+
+# Local raw MRI inputs; use the documented official sources.
+/data/mri05.nii.gz
+/data/mriT2.nii.gz

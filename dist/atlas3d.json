@@ -1,0 +1,106 @@
+[
+  {
+    "id": 0,
+    "name": "Brain tissue envelope",
+    "color": "#a2bed9",
+    "file": "atlas3d-0.bin",
+    "vertices": 13018,
+    "triangles": 25986
+  },
+  {
+    "id": 1,
+    "name": "Lateral ventricles",
+    "color": "#82dbfa",
+    "file": "atlas3d-1.bin",
+    "vertices": 3152,
+    "triangles": 6360
+  },
+  {
+    "id": 2,
+    "name": "Third and fourth ventricles",
+    "color": "#159cf3",
+    "file": "atlas3d-2.bin",
+    "vertices": 738,
+    "triangles": 1464
+  },
+  {
+    "id": 3,
+    "name": "Cerebellum",
+    "color": "#e19e78",
+    "file": "atlas3d-3.bin",
+    "vertices": 8789,
+    "triangles": 17598
+  },
+  {
+    "id": 4,
+    "name": "Thalamus",
+    "color": "#febc6b",
+    "file": "atlas3d-4.bin",
+    "vertices": 1928,
+    "triangles": 3852
+  },
+  {
+    "id": 5,
+    "name": "Caudate nucleus",
+    "color": "#bac8ff",
+    "file": "atlas3d-5.bin",
+    "vertices": 1445,
+    "triangles": 2886
+  },
+  {
+    "id": 6,
+    "name": "Putamen",
+    "color": "#b2f6d8",
+    "file": "atlas3d-6.bin",
+    "vertices": 1673,
+    "triangles": 3342
+  },
+  {
+    "id": 7,
+    "name": "Globus pallidus",
+    "color": "#ff947d",
+    "file": "atlas3d-7.bin",
+    "vertices": 694,
+    "triangles": 1380
+  },
+  {
+    "id": 8,
+    "name": "Brainstem",
+    "color": "#b2a1ed",
+    "file": "atlas3d-8.bin",
+    "vertices": 2106,
+    "triangles": 4208
+  },
+  {
+    "id": 9,
+    "name": "Hippocampus",
+    "color": "#44ebc6",
+    "file": "atlas3d-9.bin",
+    "vertices": 1555,
+    "triangles": 3106
+  },
+  {
+    "id": 10,
+    "name": "Amygdala",
+    "color": "#ff85b4",
+    "file": "atlas3d-10.bin",
+    "vertices": 478,
+    "triangles": 948
+  },
+  {
+    "id": 11,
+    "name": "Nucleus accumbens",
+    "color": "#ffd78c",
+    "file": "atlas3d-11.bin",
+    "vertices": 240,
+    "triangles": 480
+  },
+  {
+    "id": 12,
+    "name": "Basal forebrain",
+    "color": "#8edda5",
+    "file": "atlas3d-12.bin",
+    "vertices": 121,
+    "triangles": 230
+  }
+]

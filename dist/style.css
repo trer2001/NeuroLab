@@ -1,0 +1,132 @@
+:root{color-scheme:dark;--bg:#090e1b;--panel:#111a2b;--ink:#f2f5ff;--muted:#a8b7cc;--line:#263550;--cyan:#78e5d5;--gold:#ffbf84;--edge:16px}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 9% -10%,#172b48 0,transparent 58%),var(--bg);color:var(--ink);font:16px/1.53 system-ui,sans-serif}main{max-width:1280px;padding:0 40px;margin:auto}header{height:74px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.brand{font-weight:850;letter-spacing:.14em}.brand span:not(.logo),.teal{color:var(--cyan)}.logo{background:#193546;color:var(--cyan);border:1px solid #33586d;border-radius:8px;display:inline-grid;place-items:center;width:34px;height:34px;margin-right:8px}.headend{display:flex;gap:12px;align-items:center}.version,.eyebrow,.screenhead,.orient,.field label,.chartHead{color:var(--cyan);font:700 11px/1.45 ui-monospace,Consolas,monospace;letter-spacing:.13em}.version{color:var(--muted)}.hero{padding:42px 0 24px}.hero h1{font-size:clamp(2rem,6.6vw,4.7rem);line-height:1.04;letter-spacing:-.059em;margin:.1em 0 .24em}.lead{max-width:680px;color:var(--muted);font-size:clamp(1rem,2vw,1.14rem);margin:0}nav{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 15px}button,select{border:1px solid var(--line);border-radius:8px;background:#172238;color:var(--ink);font:inherit;font-size:.86rem;padding:8px 11px;cursor:pointer;min-height:36px}button:hover,select:hover{border-color:var(--cyan)}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid #85f1e0;outline-offset:3px}button.active{background:#213b49;border-color:#548b91;color:#c7fff4}button.primary{background:var(--cyan);color:#082925;border-color:transparent;font-weight:800;width:100%;margin-bottom:8px}.atlasgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(254px,303px);gap:14px}.screen,.card{border:1px solid var(--line);border-radius:var(--edge);background:var(--panel)}.screen{position:relative;min-height:490px;overflow:hidden;background:radial-gradient(ellipse at 50% 43%,#1b2b47,#090e1b 77%)}.screen:before{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(90deg,transparent 0 39px,#6382a515 39px 40px),repeating-linear-gradient(0deg,transparent 0 39px,#6382a512 39px 40px);mask-image:radial-gradient(ellipse,black,transparent 85%)}.screenhead{position:absolute;top:17px;left:18px;z-index:2;pointer-events:none;display:flex;gap:8px;align-items:center}.screenhead span:not(.dot){color:var(--muted)}.dot{width:7px;height:7px;border-radius:100%;background:var(--cyan);box-shadow:0 0 12px #80f5de80}#mount{position:absolute;inset:0;touch-action:none}#mount canvas{width:100%;height:100%;display:block}.orient{position:absolute;right:16px;bottom:15px;background:#101a2b;padding:6px;border:1px solid var(--line);border-radius:5px;pointer-events:none}.hint{position:absolute;left:16px;bottom:16px;font-size:.74rem;color:var(--muted);max-width:70%;pointer-events:none}.card{padding:20px}.card h2{margin:4px 0 7px;font-size:1.45rem;letter-spacing:-.03em}.card p:not(.eyebrow){color:var(--muted);margin:0 0 17px;font-size:.9rem}.field{margin:14px 0}.field label{display:block;color:var(--muted);margin-bottom:7px}.field input{width:100%;accent-color:var(--cyan)}output{font:700 12px ui-monospace,monospace;color:var(--cyan)}.seg,.zoom{display:flex;gap:6px;flex-wrap:wrap}.multiline{display:grid;grid-template-columns:1fr}.notes{border-top:1px solid var(--line);margin-top:19px;padding-top:13px;font-size:.77rem;color:var(--muted)}.notes b{color:var(--ink)}#atlas-error{position:absolute;top:45%;width:100%;padding:20px;z-index:2;text-align:center}.scan{background:#0b0f18}#scanWrap{position:absolute;inset:42px 12px 42px;display:grid;place-items:center}#scan{max-height:100%;max-width:100%;height:100%;object-fit:contain;min-height:0;width:100%}#loadingMRI{position:absolute;color:var(--muted)}.exphead,.chartHead{display:flex;justify-content:space-between;align-items:center;gap:8px}.exphead output{white-space:nowrap}#circuit{width:100%;display:block;min-height:125px}.key{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px;color:var(--muted);font-size:.77rem}.gold{color:var(--gold)}.chartHead{border-top:1px solid var(--line);margin-top:16px;padding-top:12px;letter-spacing:0;text-transform:none;color:var(--muted)}#trace{width:100%;height:112px;display:block;margin-top:8px}footer{margin:24px 0 38px;display:grid;grid-template-columns:1fr auto;gap:25px;border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:.83rem}footer h3{margin:0;font-size:.95rem;color:var(--ink)}footer p{max-width:650px;margin:.45em 0}.refs{display:grid;grid-template-columns:repeat(2,auto);gap:5px 16px}.refs a{color:var(--cyan);text-decoration:none}.refs a:hover{text-decoration:underline}[hidden]{display:none!important}
+@media(max-width:720px){main{padding:0 14px}header{height:60px}.hero{padding-top:27px}.atlasgrid{grid-template-columns:1fr}.screen{min-height:360px}.card{padding:15px}footer{grid-template-columns:1fr}#circuit text{font-weight:bold}}@media(max-width:395px){nav button{font-size:.75rem;padding:7px}.screen{min-height:300px}.version{display:none}.orient{font-size:9px}}
+.controls select{width:100%;margin-bottom:4px;text-overflow:ellipsis}.card p.roinote{font-size:.77rem;line-height:1.45;margin:7px 0 0}.card p.roinote strong{color:var(--ink)}#researchPlot{position:absolute;inset:37px 4px 42px;display:grid;place-items:stretch}#peakCanvas{width:100%;height:100%;touch-action:none}#peakInfo{display:block;margin:7px 0}#studyInfo{margin:11px 0}#studyInfo p{font-size:.82rem;margin-bottom:9px}#studySource{color:var(--cyan);display:inline-block;margin-top:12px}#research .screen{min-height:450px}@media(max-width:720px){#research .screen{min-height:340px}}
+#lobeLegend{display:flex;flex-wrap:wrap;gap:4px 8px;color:var(--muted);font-size:.67rem;margin-top:8px}#lobeLegend span{display:inline-flex;gap:4px;align-items:center}#lobeLegend i{width:7px;height:7px;display:inline-block;border-radius:2px}.controls label[for="study"]{display:block;color:var(--cyan);font-size:.7rem;letter-spacing:.1em;margin:8px 0}
+#neuronStage{min-height:570px;background:radial-gradient(ellipse at 47% 50%,#13263a,#090e1b 77%)}#neuronCanvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}.neuronHUD{pointer-events:none;position:absolute;left:16px;right:16px;bottom:15px;display:flex;gap:7px;flex-wrap:wrap}.legendKey{font-size:.7rem;border:1px solid #3b6970;background:#101b2b;border-radius:20px;padding:4px 8px;color:#a6f2e7}.legendKey.rose{color:#f4a1bf;border-color:#78536a}.legendKey.gold{color:#ffcb86;border-color:#745d41}#growthChart{width:100%;height:65px;display:block;margin-bottom:8px}.smallLink{color:var(--cyan);font-size:.79rem}#plasticStats{display:block;line-height:1.55}.screen:before{z-index:1}.screenhead,.neuronHUD{z-index:2}@media(max-width:720px){#neuronStage{min-height:380px}}
+.mriDisplay{margin:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;color:var(--muted);font-size:.84rem}.mriDisplay summary{cursor:pointer}#scan{cursor:crosshair}#mriComp{position:absolute;top:69px;right:13px;width:min(23%,165px);display:grid;gap:8px}#mriComp figure{margin:0;background:#0b0f18;border:1px solid #425476;border-radius:8px;overflow:hidden}#mriComp canvas{display:block;width:100%;height:auto;max-height:140px;object-fit:contain;cursor:crosshair}#mriComp figcaption{padding:3px 6px;font-size:.68rem;color:var(--muted)}.scan.linked #scanWrap{right:25%}.screen .hint{max-width:90%}@media(max-width:550px){#mriComp{width:26%}.scan.linked #scanWrap{right:28%}}
+.coursegrid{display:grid;grid-template-columns:minmax(190px,255px) minmax(0,1fr);gap:14px}.lessonIndex nav{display:grid;gap:6px;margin:12px 0 0}.lessonIndex button{text-align:left;padding:7px 10px}.lessonMain{min-width:0}.lessonDiagram{background:radial-gradient(ellipse at 50% 49%,#1d334c,#0c1527 80%);border:1px solid var(--line);border-radius:11px;margin:14px 0;overflow:hidden}.lessonDiagram svg{display:block;width:100%;height:auto}.lessonExplain{display:flex;align-items:flex-start;gap:13px;border-top:1px solid var(--line);margin-top:13px;padding:13px 0 0}.lessonExplain output{white-space:nowrap;margin-top:3px}.lessonBottom{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;align-items:center}.lessonBottom a,.shelf a{color:var(--cyan);font-size:.84rem;text-decoration:none}.lessonBottom a:hover,.shelf a:hover{text-decoration:underline}.shelf{margin-top:15px}.shelf #bookShelf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 16px}.shelf small{color:var(--muted);font-size:.68rem;display:block}@media(max-width:720px){.coursegrid{grid-template-columns:1fr}.lessonIndex nav{display:flex;flex-wrap:nowrap;overflow-x:auto;padding-bottom:5px}.lessonIndex nav button{flex:none}.shelf #bookShelf{grid-template-columns:1fr}}
+
+/* 05: Reproducible, bilingual lab bench */
+.practiceGrid{display:grid;grid-template-columns:minmax(255px,.74fr) minmax(0,1.66fr);gap:17px}
+.practiceIntro{display:flex;justify-content:space-between;align-items:flex-start;gap:15px;margin-bottom:17px}
+.practiceIntro h2{margin:.22em 0}
+.practiceIntro p:not(.eyebrow){margin:.4em 0;max-width:62ch}
+.practiceBadge{flex:none;padding:8px 11px;border:1px solid #356f6d;border-radius:20px;color:#8ce4d5;background:#0d252c;font-size:.69rem;font-weight:700;letter-spacing:.08em}
+.practiceQuestion{padding:10px 0;border-bottom:1px solid #263a54}
+.practiceLimit{border-left:2px solid #5cc6b4;padding-left:13px;font-size:.88rem;margin:14px 0 17px}
+.practiceReport{min-width:0}
+.practiceLegend{display:flex;flex-wrap:wrap;gap:8px 16px;margin:9px 0 15px;font-size:.9rem}
+#trialLegendA{color:#71eddb}#trialLegendB{color:#ffca7b}
+#trialGroupBox{display:flex;gap:10px;align-items:center;margin-bottom:8px}
+#trialGroupBox[hidden]{display:none}
+#trialGroupBox select{max-width:250px}
+#trialSeed{width:100%;padding:8px 10px;color:inherit;background:#101b2c;border:1px solid #3a526a;border-radius:7px;min-height:42px}
+#trialUnit{margin:8px 0 2px}
+#trialChart{background:#0b1524;border:1px solid #263d54;display:block;width:100%;height:auto;border-radius:12px}
+#trialMetrics{border-collapse:collapse;font-variant-numeric:tabular-nums;width:100%;margin:12px 0;text-align:left;color:#c5d5e8;font-size:.87rem}
+#trialMetrics td,#trialMetrics th{border-bottom:1px solid #253b54;padding:7px 5px}
+#trialMetrics tr>*:first-child{width:66%;font-weight:500}
+.practiceActions{flex-wrap:wrap}
+#trialStatus{min-height:1.6em;font-size:.84rem;margin:5px 0 0;color:#a6e2d9}
+.practiceBottom{margin-top:17px}
+#trialHistory{display:grid;gap:6px;margin:10px 0}
+#trialHistory button{text-align:left}
+.evidenceList{display:grid;grid-template-columns:minmax(100px,.55fr) 1.45fr;gap:8px 14px}
+.evidenceList dd{margin:0;color:#bacce0}
+@media(max-width:720px){.practiceGrid{grid-template-columns:1fr}.practiceIntro{display:block}.practiceBadge{display:inline-block;margin-top:8px}.practiceBottom{gap:12px}}
+#practice [hidden]{display:none!important}
+
+/* Comparable scans use the same physical extent, scale and orientation. */
+#scanWrap figure{position:relative;display:grid;place-items:center;margin:0;width:100%;height:100%;min-height:0;min-width:0}
+#scanWrap figure[hidden],#scanAName[hidden],#mriClearMeasure[hidden]{display:none}
+#scanB{max-height:100%;max-width:100%;height:100%;width:100%;object-fit:contain;min-height:0;cursor:crosshair}
+.scan.compare #scanWrap{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;right:12px}
+.scan.compare #scanWrap figure{background:#080d15;border:1px solid #35435c;border-radius:8px;overflow:hidden;padding-bottom:24px}
+.scan.compare #scanWrap figcaption{position:absolute;bottom:2px;left:8px;font:700 12px/1.5 ui-monospace,monospace;color:#abddd8;pointer-events:none}
+.scan.compare.linked #scanWrap{bottom:134px}
+.scan.compare.linked #mriComp{top:auto;bottom:37px;left:12px;right:12px;width:auto;grid-template-columns:1fr 1fr}
+.scan.compare.linked #mriComp canvas{height:63px}
+.mriMeasure,#mriTour{margin-top:14px;padding-top:12px;border-top:1px solid #31425a}
+#mriTour summary{cursor:pointer;color:#a8e7d9;margin-bottom:9px}
+#mriTour a{font-size:.84rem;display:inline-block;margin-top:8px}
+#mriLength{display:block;color:#ffca7b;margin-left:0;min-height:1.5em}
+#cellPlot{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+#cellPlot:active{cursor:grabbing}
+#cells [hidden]{display:none}
+#cellSeed{color:inherit;background:#101b2c;border:1px solid #3a526a;border-radius:7px;min-height:40px;padding:8px}
+.cellEdgeToggle{display:flex;align-items:center;gap:8px}
+#cellStatus{margin-left:0;display:block}
+#cellStats{display:block;color:#9ee9dd;margin-top:8px;font-variant-numeric:tabular-nums}
+.eegChart{display:block;width:100%;height:auto;background:#0a1423;border:1px solid #283f58;border-radius:10px}
+.eegLegend span:first-child{color:#7cedd4}.eegLegend span:last-child{color:#ffc47d}
+.eegElectrodes{max-width:205px;margin:6px auto}
+.eegElectrodes svg{display:block;width:100%}
+.eegLabels .eegActive{fill:#fff0ac;stroke:#fff0ac;stroke-width:.35}
+.eegControls>label{margin-top:5px}
+#eegStatus{display:block;margin-left:0}
+#eegStats{border-collapse:collapse;width:100%;margin-top:10px;text-align:left;font-variant-numeric:tabular-nums}
+#eegStats td,#eegStats th{padding:7px;border-bottom:1px solid #253b54;font-size:.86rem}
+#eegStats th:first-child{width:63%;font-weight:500}
+.eegNotes{margin-top:17px}
+.eegNotes p{max-width:78ch}
+#effectButtons{display:grid;gap:7px;margin-top:8px}
+#effectButtons button{text-align:left}
+#effectButtons button.active,.anatomyModes button[aria-pressed=true]{border-color:#5dafac;color:#a6f1dc;background:#19343f}
+.effectSimple{font-size:1.04rem;line-height:1.6}
+#effectFlow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:0;list-style:none;margin:20px 0}
+#effectFlow li{display:flex;flex-direction:column;gap:9px;padding:11px 9px;border:1px solid #335677;background:#111e32;border-radius:10px;font-size:.86rem}
+#effectFlow b{font:700 .77rem/1.3 ui-monospace,monospace;color:#84e5cf}
+#effectSources,.anatomySources{display:flex;flex-direction:column;gap:7px;margin:12px 0}
+#anatomyMount{position:absolute;inset:30px 0 29px;touch-action:none;cursor:grab}
+#anatomyMount:active{cursor:grabbing}
+#anatomyMount canvas{display:block}
+#anatomyStatus{position:absolute;left:1em;top:3em;pointer-events:none}
+@media(max-width:480px){#effectFlow{grid-template-columns:1fr}#effectFlow li{flex-direction:row}}
+.dynGrid .controls select{margin-top:5px;margin-bottom:8px}
+#dynamicStage{min-height:380px;margin-bottom:8px}
+#dynamicCanvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+#dynamicCanvas:active{cursor:grabbing}
+#dynamicChart,#dynAIChart{display:block;width:100%;height:auto;border-radius:10px;background:#0a1423;border:1px solid #283f58}
+#dynLegend0{color:#7ff0cf}#dynLegend1{color:#ffae69}#dynLegend2{color:#ac9afe}
+.dynStats{display:grid;grid-template-columns:1fr minmax(7rem,.4fr);gap:6px 12px;color:#b8cce1;font-size:.86rem}
+.dynStats dd{margin:0;text-align:right;font-variant-numeric:tabular-nums;color:#e5f3fd}
+.dynBottom{margin-top:17px}
+.dynNotes details{border-top:1px solid #354565;padding:10px 0}
+.dynNotes summary{cursor:pointer;color:#a6e9dc}
+.dynNotes code{overflow-wrap:anywhere}
+#dynSeed{color:inherit;background:#101b2c;border:1px solid #3a526a;border-radius:7px;min-height:40px;padding:8px}
+#dynStatus{display:block;min-height:1.55em;margin-left:0;color:#a3d8cf}
+@media(max-width:480px){#dynamicStage{min-height:320px}}
+#anatomyOverlay{position:absolute;inset:30px 0 29px;display:block;width:100%;height:calc(100% - 59px);pointer-events:none}
+.cutControls{border:1px solid #335470;border-radius:10px;padding:9px 10px;margin:9px 0;background:#101b2c}
+.cutControls[hidden]{display:none}
+.cutControls .cellEdgeToggle{margin:6px 0;text-transform:none;font-size:.81rem}
+#anatomyPicked{min-height:1.55em;color:#aedccc}
+
+/* The learning route reuses the site's cards without inheriting experiment density. */
+.routeIntro{align-items:center;margin-bottom:16px}
+.routeMeter{min-width:min(100%,170px);display:grid;gap:6px;color:#dcf7f3}
+.routeMeter progress{width:100%;height:13px;accent-color:#7eebdc}
+.routeGrid{display:grid;grid-template-columns:minmax(0, .8fr) minmax(0, 1.65fr);gap:16px}
+.routeList,.routeActivity{padding:clamp(16px,3vw,26px)}
+.routeList h3,.routeActivity h3{margin:0 0 10px}
+#routeTitle{font-size:clamp(1.3rem,3vw,2rem)}
+#routeNav{display:grid;gap:8px}
+#routeNav button{text-align:left;overflow-wrap:anywhere;white-space:normal}
+.routeActivity>p{margin-top:0}
+#routeBadge[data-kind="model"]{color:#ffd39d}
+#routeBadge[data-kind="atlas"]{color:#c3ceff}
+#routeForm{margin-top:20px}
+#routeForm fieldset{margin:0 0 12px;border:0;padding:0;min-width:0}
+#routeForm legend{font-weight:700;margin-bottom:10px;padding:0}
+#routeAnswers{display:grid;gap:8px}
+.routeOption{display:flex;align-items:flex-start;gap:10px;padding:11px 12px;border:1px solid #354760;border-radius:10px;color:#e4edf9;cursor:pointer}
+.routeOption:has(input:checked){border-color:#7eebdc;background:#21383c}
+.routeOption input{flex:none;accent-color:#7eebdc;margin:3px 0 0}
+#routeFeedback:not(:empty),#routeFinish:not([hidden]){margin:14px 0;padding:12px 14px;border:1px solid #7d604e;border-radius:10px}
+#routeFeedback[data-result="correct"],#routeFinish:not([hidden]){border-color:#427f75;background:#183331}
+.routeReading{margin-top:18px;border-top:1px solid #354760;padding-top:12px}
+#routeRefs{display:flex;gap:8px 18px;flex-wrap:wrap;margin-top:8px}
+.routeReturn:not([hidden]){display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px;padding:10px 16px}
+.routeReturn span{font-size:.92em;color:#d4e4f3}
+@media(max-width:720px){.routeGrid{grid-template-columns:minmax(0,1fr)}.routeList{order:2}.routeIntro{align-items:stretch}.routeReturn:not([hidden]){flex-wrap:wrap}}
